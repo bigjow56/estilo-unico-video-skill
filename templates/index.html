@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>Template 4 Planos — 1920x1080</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body {
+      width: 1920px;
+      height: 1080px;
+      overflow: hidden;
+      background: #090A0F;
+    }
+    canvas#stage {
+      display: block;
+      width: 1920px;
+      height: 1080px;
+    }
+  </style>
+</head>
+<body>
+  <div id="root" data-composition-id="main" data-no-timeline data-start="0" data-duration="10.0" data-width="1920" data-height="1080" data-fps="30">
+    <canvas id="stage" width="1920" height="1080" data-layout-allow-overflow></canvas>
+  </div>
+  <script src="engine_4planes_template.js"></script>
+</body>
+</html>
